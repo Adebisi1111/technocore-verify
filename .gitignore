@@ -1,2 +1,5 @@
 .keys/
 __pycache__/
+
+# never commit the encrypted backup or the plaintext key
+technocore-did-ENCRYPTED-BACKUP.json
