@@ -3,3 +3,5 @@ __pycache__/
 
 # never commit the encrypted backup or the plaintext key
 technocore-did-ENCRYPTED-BACKUP.json
+technocore-did-BACKUP-v2.json
+_rewrap.py
