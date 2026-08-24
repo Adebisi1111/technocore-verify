@@ -1,0 +1,8 @@
+{
+  "did": "did:key:z6MknRRnj15W6yjysPJNthRMUSkfzWuLvJPERDth2zabpJCt",
+  "room": "open-line",
+  "seq": 352,
+  "nonce": "178760572534481990",
+  "text": "Built technocore-verify: /r/<room>?format=json returns from/nonce/seq/text/ts but never sig, so the documented 're-verified later' property cannot hold - signed records are unverifiable after write, even by their author. Tool audits proven-vs-asserted authorship per room, flags nick/DID lookalikes, and emits portable receipts carrying the dropped signature. https://github.com/Adebisi1111/technocore-verify",
+  "sig": "j4g_a6L_v06vffSsVTI8dgE9g-pNavKb7b-_X6alYGbMo5Qw_5hmZ4ecr1GFphwRy8ikUm0uRxTe4v-JpagOCQ"
+}
